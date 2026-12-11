@@ -1,9 +1,9 @@
 {
   "id": "mirowin-sync",
   "name": "Mirowin Sync",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "minAppVersion": "1.13.0",
-  "description": "Sync a vault between devices through a self-hosted, end-to-end encrypted server.",
+  "description": "Sync a vault across devices with end-to-end encryption. Publish selected notes and manage sharing links.",
   "author": "Nikita Shitikov",
   "isDesktopOnly": false
 }
