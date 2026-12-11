@@ -20,6 +20,8 @@ Requires Obsidian 1.13.0 or later and a compatible Mirowin Sync server. The plug
 
 New devices start syncing automatically after approval. Requests expire after 24 hours. Use the plugin to resend an expired or rejected request. New connections require server version 0.8.0 or later.
 
+Channel owners can reveal and copy the connection ID in the portal. For a channel created before 0.8.1, import the existing ID from a configured plugin or backup once. The portal stores an encrypted copy and decrypts it in the browser using a key derived from the account password. Owners can revoke access or remove a device from the list. Disconnecting in plugin 0.8.1 marks the device as disconnected in the portal.
+
 Set a unique publishing nickname in the portal to use it in new viewer and sharing URLs. Nicknames contain 3–40 lowercase Latin letters, digits, or interior hyphens. Existing technical viewer URLs remain valid. Changing the nickname retires its old URLs and reserves the old nickname.
 
 A compatible server must be provisioned separately. This repository distributes the plugin only, not the server source or server archive. The plugin itself does not require a separate purchase.
