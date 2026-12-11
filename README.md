@@ -15,8 +15,12 @@ Requires Obsidian 1.13.0 or later and a compatible Mirowin Sync server. The plug
 
 1. Install Mirowin Sync from the Community plugins directory, once available, or download the matching release assets from [GitHub Releases](https://github.com/mirowin/mirowin.obsidian.sync/releases).
 2. For manual installation, place `main.js`, `manifest.json` and `styles.css` in the `plugins/mirowin-sync` directory inside your vault's configuration folder (normally `.obsidian`), then enable the plugin.
-3. Open your server's web account portal, register and confirm your email address, create a synchronization channel, and issue an individual device code.
-4. In the plugin settings enter your server URL, channel ID and device code, and connect. Repeat for each device using the same channel and a separate device code.
+3. Open your server's web account portal, register, confirm your email address, and create a synchronization channel.
+4. In the plugin settings enter the server URL and channel ID, then select **Connect**. Approve the pending request in the channel’s **Devices** section. Repeat for each device.
+
+New devices start syncing automatically after approval. Requests expire after 24 hours. Use the plugin to resend an expired or rejected request. New connections require server version 0.8.0 or later.
+
+Set a unique publishing nickname in the portal to use it in new viewer and sharing URLs. Nicknames contain 3–40 lowercase Latin letters, digits, or interior hyphens. Existing technical viewer URLs remain valid. Changing the nickname retires its old URLs and reserves the old nickname.
 
 A compatible server must be provisioned separately. This repository distributes the plugin only, not the server source or server archive. The plugin itself does not require a separate purchase.
 
@@ -30,7 +34,7 @@ No advertising, analytics or telemetry is implemented in the plugin. The server 
 
 ## Migration from Simple Encrypted Sync
 
-Disable the old plugin and close Obsidian. Copy its `data.json` from the old plugin directory `simple-encrypted-sync` to `mirowin-sync` before first launch to preserve existing settings. For channels migrated to account-based access, obtain a new individual device code in the server portal. Repeat on each device. Back up your vault before migration.
+Disable the old plugin and close Obsidian. Copy its `data.json` from the old plugin directory `simple-encrypted-sync` to `mirowin-sync` before first launch to preserve existing settings. Existing approved devices keep their access. After claiming an unmanaged channel in the portal, send and approve a request from each device. Back up your vault before migration.
 
 ## Releases and license
 
