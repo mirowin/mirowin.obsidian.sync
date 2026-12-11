@@ -7,7 +7,8 @@ Synchronize an Obsidian vault between devices through a self-hosted server. The 
 - Automatic synchronization of notes and attachments with end-to-end encryption (AES-256-GCM).
 - Conflict copies preserve competing file edits.
 - Account management, synchronization channels, individual device credentials and synchronization status.
-- Optional web publishing with private, public or secret-link visibility. New web copies are private by default.
+- Optional web publishing with a collapsible folder tree for selecting notes and folders. New web copies are private by default.
+- Bulk visibility changes and shareable links in the plugin with server 0.8.2 or later.
 
 ## Requirements and setup
 
@@ -30,7 +31,7 @@ A compatible server must be provisioned separately. This repository distributes 
 
 The plugin connects to the server URL you configure. Synchronization sends encrypted vault data; the server does not receive the vault encryption key or plaintext file names and contents of the primary synchronized copy. Account email verification is handled by the configured server.
 
-Optional web publishing is different from encrypted synchronization: explicitly selected notes, folders and their associated files are sent to the server as a separate plaintext web copy. Visibility is managed in the account portal; public items can be accessed by anyone and secret-link items by people who have the link. The server operator can access this web copy even when its visibility is private.
+Optional web publishing is different from encrypted synchronization: explicitly selected notes, folders and their associated files are sent to the server as a separate plaintext web copy. Manage visibility from the plugin or the account portal. Anyone can open public items. Secret-link items are accessible to people who have the link. The server operator can access this web copy even when its visibility is private.
 
 No advertising, analytics or telemetry is implemented in the plugin. The server operator is responsible for availability, backups and network security. Use an HTTPS server URL.
 
